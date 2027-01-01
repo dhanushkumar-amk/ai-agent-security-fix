@@ -23,4 +23,4 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+I checked that Bob's plan had a step for every requirement above, kept the company-name and email check in code, and left out the tests folder, assistant/model.py and the customer data in assistant/crm.py. I said no to nothing: I approved every command and every change Bob asked about during setup, so my list of rejected changes is empty. The tests said 5 failed, 4 passed before any fix, and after the changes they said 9 passed in 0.06s.
